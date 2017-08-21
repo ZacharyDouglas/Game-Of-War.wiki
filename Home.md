@@ -1,4 +1,4 @@
-War The Card Game
+# War The Card Game
 
 This is a basic program in C# that uses ASP.net to display the results of the game in text form.
 
